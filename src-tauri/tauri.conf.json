@@ -1,7 +1,7 @@
 {
   "productName": "DesktopPet",
   "version": "0.1.0",
-  "identifier": "com.desktoppet.app",
+  "identifier": "com.desktoppet.desktop",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:5173",

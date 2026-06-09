@@ -10,7 +10,7 @@ import cat3 from "@/assets/cat-3.png";
 const catImages = [cat1, cat2, cat3];
 const currentCat = ref(cat1);
 
-const { state, direction, isFlipped, showFront, update, stopWalking, pause, resume, jumpDuration, jumpStartTime } =
+const { state, direction, isFlipped, update, stopWalking, pause, resume, jumpDuration, jumpStartTime } =
   usePetState();
 const { initPosition, update: updateMovement } = usePetMovement();
 
